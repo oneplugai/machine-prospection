@@ -1,0 +1,22 @@
+{
+  "name": "machine-prospection",
+  "version": "1.0.0",
+  "description": "Ton ingénieur GTM dans Claude : un cerveau (cible, signaux, offre, preuves, apprentissages), un chef et 17 agents pour cibler, construire la liste, écrire les séquences, rester délivrable, trier les réponses et piloter. En français. Claude prépare, tu envoies.",
+  "author": {
+    "name": "OnePlugAI",
+    "url": "https://oneplugai.com"
+  },
+  "homepage": "https://oneplugai.com/machine-prospection/",
+  "repository": "https://github.com/oneplugai/machine-prospection",
+  "license": "MIT",
+  "keywords": [
+    "prospection",
+    "gtm",
+    "outbound",
+    "linkedin",
+    "cold email",
+    "claude",
+    "skills",
+    "vente"
+  ]
+}

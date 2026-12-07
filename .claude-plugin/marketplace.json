@@ -1,0 +1,16 @@
+{
+  "name": "oneplugai-prospection",
+  "owner": {
+    "name": "OnePlugAI"
+  },
+  "metadata": {
+    "description": "Les systèmes Claude gratuits d'OnePlugAI."
+  },
+  "plugins": [
+    {
+      "name": "machine-prospection",
+      "source": ".",
+      "description": "Ton ingénieur GTM dans Claude : de la liste aux rendez-vous, 1 cerveau commun."
+    }
+  ]
+}
